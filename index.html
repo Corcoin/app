@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Tools Hub</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3em;
+  margin-top: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.card {
+  background: #1a1a1a;
+  margin: 15px 0;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 20px;
+  background: #00ffcc;
+  color: black;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.trending {
+  color: #00ffcc;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🔥 Free Tools Hub</h1>
+<p class="trending">Trending Now • Updated Daily</p>
+
+<div class="container" id="tools"></div>
+
+<script>
+const links = [
+"https://shrinkme.click/l5HW",
+"https://shrinkme.click/fxz1",
+"https://shrinkme.click/9PTa0jE",
+"https://shrinkme.click/Ode9B8pm",
+"https://shrinkme.click/QkKF8",
+"https://shrinkme.click/0IJXj5",
+"https://shrinkme.click/xVuT7IFO",
+"https://shrinkme.click/TlL8YE",
+"https://shrinkme.click/gSfyYn",
+"https://shrinkme.click/PotJ",
+"https://shrinkme.click/iq5KMsH",
+"https://shrinkme.click/io9T86xJ",
+"https://shrinkme.click/6pUUJWu3",
+"https://shrinkme.click/CQ5MDjdO",
+"https://shrinkme.click/2I7pMlp",
+"https://shrinkme.click/qfGI8SUC",
+"https://shrinkme.click/2fhgOHzC",
+"https://shrinkme.click/HJunJJN",
+"https://shrinkme.click/IwcZ",
+"https://shrinkme.click/pPdiKxI2",
+"https://shrinkme.click/zsuot30",
+"https://shrinkme.click/LBNgf",
+"https://shrinkme.click/mWvK39o",
+"https://shrinkme.click/EXFA8Np",
+"https://shrinkme.click/xdSQ",
+"https://shrinkme.click/Qu6lH",
+"https://shrinkme.click/sGqEpXj8",
+"https://shrinkme.click/holD",
+"https://shrinkme.click/edTM",
+"https://shrinkme.click/AUzOrgXZ",
+"https://shrinkme.click/WsQXJ9",
+"https://shrinkme.click/6sM0u7J",
+"https://shrinkme.click/nqKv4IR",
+"https://shrinkme.click/ansR",
+"https://shrinkme.click/JC9SEN",
+"https://shrinkme.click/MD2ij6Bo",
+"https://shrinkme.click/1u8YA",
+"https://shrinkme.click/YdrikZup",
+"https://shrinkme.click/i9RxYagD",
+"https://shrinkme.click/T5funpY",
+"https://shrinkme.click/EY3NoLPw",
+"https://shrinkme.click/Ko6aaW",
+"https://shrinkme.click/0PeLmOw",
+"https://shrinkme.click/PkNIVsu",
+"https://shrinkme.click/0nur",
+"https://shrinkme.click/sIgrHbz",
+"https://shrinkme.click/J5sHiC",
+"https://shrinkme.click/LnVlJWNZ",
+"https://shrinkme.click/jewOOg",
+"https://shrinkme.click/uuMMc",
+"https://shrinkme.click/ZDi4m",
+"https://shrinkme.click/tPeeeDZw",
+"https://shrinkme.click/h0THU",
+"https://shrinkme.click/iCeRojO",
+"https://shrinkme.click/VwUCXv",
+"https://shrinkme.click/2hWkfp",
+"https://shrinkme.click/iLCAYVv",
+"https://shrinkme.click/BsvUpZ",
+"https://shrinkme.click/ylrl",
+"https://shrinkme.click/REwv"
+];
+
+const container = document.getElementById("tools");
+
+links.forEach((link, index) => {
+  const card = document.createElement("div");
+  card.className = "card";
+
+  card.innerHTML = `
+    <h2>🔥 Free Tool #${index + 1}</h2>
+    <p>Trending tool people are using right now</p>
+    <a class="button" href="${link}" target="_blank">Try Now</a>
+  `;
+
+  container.appendChild(card);
+});
+</script>
+
+</body>
+</html>
